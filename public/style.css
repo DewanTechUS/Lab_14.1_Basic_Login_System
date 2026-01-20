@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+}
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  color: #4da3ff;
+}
+
+h2 {
+  text-align: center;
+  color: #dddddd;
+}
+
+h3 {
+  color: #4da3ff;
+}
+
+p {
+  color: #ffffff;
+}
+
+pre {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+a {
+  color: #4da3ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.success {
+  color: #2ecc71;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+hr {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#sound-btn {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+#sound-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #ffffff;
+}
+
+#sound-btn.muted {
+  background: rgba(255, 0, 0, 0.6);
+  border-color: #ff4444;
+}
+
+#sound-btn.muted:hover {
+  background: rgba(255, 0, 0, 0.8);
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 92%;
+    margin: 20px auto;
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  pre {
+    font-size: 13px;
+    padding: 10px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  #sound-btn {
+    top: 12px;
+    width: 56px;
+    height: 56px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  #sound-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 13px;
+  }
+}
